@@ -22,13 +22,12 @@ Sou estudante da ETEC Professor Basilides de Godoy. Atualmente, desenvolvo proje
 
 | Projeto | Tecnologias | Descrição |
 | --- | --- | --- |
-| [Sistema de Pedido](https://github.com/jottasilvasj/Sistema-Pedidos-e-Checkout) | C# | Sistema de Pedidos. |
-| [Calculadora IMC e Peso Ideal](https://github.com/joao-dev-ds/Calculadora_IMC_e_Peso_Ideal) | HTML, CSS e JavaScript | Sistema web para cálculo de IMC e estimativa de peso ideal. |
-| [Cardápio](https://github.com/JoaoSJesus/Cardapio) | HTML, CSS, JavaScript | Projeto web para exibição e gerenciamento de cardápio digital. |
-| [Calculadoras PW II](https://github.com/joao-dev-ds/calculadoras-pwII) | JavaScript | Coleção de calculadoras desenvolvidas em JavaScript para a disciplina de Programação Web II. |
-| [Gestão Financeira](https://github.com/jottasilvasj/GestaoFinanceira) | C# | Projeto em C# focado em getsão financeira. |
-| [Moda do Amanhã](https://github.com/joao-dev-ds/modao-do-amanha) | C# | Projeto desenvolvido com foco em soluções inovadoras. |
-| [Sistema-de-Bicicleta](https://github.com/jottasilvasj/Sistema-de-Bicicleta) | C# | Sistema para gerenciamento de bicicletas. |
+| [Sistema-Pedidos-e-Checkout](https://github.com/jottasilvasj/Sistema-Pedidos-e-Checkout) | C# | Sistema de pedidos e checkout com foco em fluxo de vendas e organização de itens. |
+| [GestaoFinanceira](https://github.com/jottasilvasj/GestaoFinanceira) | C# | Aplicação para controle financeiro com organização de gastos e entradas. |
+| [bot-automacao](https://github.com/jottasilvasj/bot-automacao) | Python | Projeto de automação com Python para execução de tarefas repetitivas. |
+| [site-corte](https://github.com/jottasilvasj/site-corte) | HTML, CSS e JavaScript | Site institucional para barbearia com layout moderno e responsivo. |
+| [Cardapio](https://github.com/jottasilvasj/Cardapio) | HTML, CSS e JavaScript | Cardápio digital com estrutura simples e visual acessível. |
+| [Jogo-da-Adivinha-o-em-Python](https://github.com/jottasilvasj/Jogo-da-Adivinha-o-em-Python) | Python | Jogo interativo de adivinhação desenvolvido em Python. |
 
 ---
 
@@ -70,4 +69,4 @@ Sou estudante da ETEC Professor Basilides de Godoy. Atualmente, desenvolvo proje
 
 ## Contato
 
-Estou aberto a conexões profissionais, feedbacks e oportunidades na área de tecnologia. Entre em contato comigo através do meu [LinkedIn](https://www.linkedin.com/in/jo%C3%A3osjpedro/) ou acompanhe[...]
+Estou aberto a conexões profissionais, feedbacks e oportunidades na área de tecnologia. Entre em contato comigo através do meu [LinkedIn](https://www.linkedin.com/in/jo%C3%A3osjpedro/) ou acompanhe meus projetos no [GitHub](https://github.com/jottasilvasj).
