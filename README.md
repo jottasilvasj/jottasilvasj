@@ -1,72 +1,35 @@
-<h1 align="center">Olá, eu sou João Pedro!</h1>
+<h1 align="center">Olá! Eu sou João Pedro 👋</h1>
 
 <p align="center">
-  Estudante de Desenvolvimento de Sistemas e aspirante a Engenheiro de Software
+  Estudante de Desenvolvimento de Sistemas na <strong>ETEC Basilides de Godoy</strong><br>
+  São Paulo, SP · 2º semestre, seguindo para o 3º · <strong>Em busca de estágio</strong>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jo%C3%A3osjpedro/">LinkedIn</a>
-  ·
-  <a href="https://github.com/JoaoSJesus">GitHub</a>
+  <a href="https://www.linkedin.com/in/jottapedrosj">LinkedIn</a> ·
+  <a href="mailto:sdj.joaopedro@gmail.com">E-mail</a>
 </p>
 
 ---
 
 ## Sobre mim
 
-Sou estudante da ETEC Professor Basilides de Godoy. Atualmente, desenvolvo projetos práticos de back-end, mobile e manipulação de dados.
+Estou cursando Desenvolvimento de Sistemas e gosto de aprender construindo projetos. Tenho interesse em oportunidades de estágio onde possa desenvolver minhas habilidades, colaborar com uma equipe e ganhar experiência prática na área de tecnologia.
 
----
+## Tecnologias
+
+- **Linguagens:** C# e Python
+- **Banco de dados:** MySQL
 
 ## Projetos em destaque
 
-| Projeto | Tecnologias | Descrição |
-| --- | --- | --- |
-| [Sistema-Pedidos-e-Checkout](https://github.com/jottasilvasj/Sistema-Pedidos-e-Checkout) | C# | Sistema de pedidos e checkout com foco em fluxo de vendas e organização de itens. |
-| [GestaoFinanceira](https://github.com/jottasilvasj/GestaoFinanceira) | C# | Aplicação para controle financeiro com organização de gastos e entradas. |
-| [bot-automacao](https://github.com/jottasilvasj/bot-automacao) | Python | Projeto de automação com Python para execução de tarefas repetitivas. |
-| [site-corte](https://github.com/jottasilvasj/site-corte) | HTML, CSS e JavaScript | Site institucional para barbearia com layout moderno e responsivo. |
-| [Cardapio](https://github.com/jottasilvasj/Cardapio) | HTML, CSS e JavaScript | Cardápio digital com estrutura simples e visual acessível. |
-| [Jogo-da-Adivinha-o-em-Python](https://github.com/jottasilvasj/Jogo-da-Adivinha-o-em-Python) | Python | Jogo interativo de adivinhação desenvolvido em Python. |
-
----
-
-## Habilidades Técnicas
-
-### Linguagens
-<p>
-  <img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#"/>
-  <img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python"/>
-  <img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="Javascript"/>
-</p>
-
-### Mobile & Front-end
-<p>
-  <img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" alt="Kotlin"/>
-  <img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" alt="Android"/>
-  <img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5"/>
-  <img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS"/>
-</p>
-
-### Bancos de Dados
-<p>
-  <img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL"/>
-</p>
-
-### Ferramentas & Controle de Versão
-<p>
-  <img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git"/>
-<img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" style="filter: brightness(0) invert(1);"/>
-</p>
-
-### Plataformas
-<p>
-  <img height="32" src="https://img.icons8.com/color/48/microsoft-excel-2019--v1.png" alt="Microsoft Excel"/>
-  <img height="32" src="https://img.icons8.com/color/48/azure-1.png" alt="Microsoft Azure"/>
-</p>
-
----
+- [GestaoFinanceira](https://github.com/jottasilvasj/GestaoFinanceira) — projeto em C# voltado à gestão financeira.
+- [Sistema-Pedidos-e-Checkout](https://github.com/jottasilvasj/Sistema-Pedidos-e-Checkout) — projeto em C# relacionado a pedidos e checkout.
+- [bot-automacao](https://github.com/jottasilvasj/bot-automacao) — projeto de automação desenvolvido em Python.
 
 ## Contato
 
-Estou aberto a conexões profissionais, feedbacks e oportunidades na área de tecnologia. Entre em contato comigo através do meu [LinkedIn](https://www.linkedin.com/in/jo%C3%A3osjpedro/) ou acompanhe meus projetos no [GitHub](https://github.com/jottasilvasj).
+Estou aberto a conversar sobre estágio, projetos e oportunidades de aprendizado.
+
+- LinkedIn: [linkedin.com/in/jottapedrosj](https://www.linkedin.com/in/jottapedrosj)
+- E-mail: [sdj.joaopedro@gmail.com](mailto:sdj.joaopedro@gmail.com)
