@@ -1,8 +1,8 @@
 <h1 align="center">Olá! Eu sou João Pedro 👋</h1>
 
 <p align="center">
-  Estudante de Desenvolvimento de Sistemas na <strong>ETEC Basilides de Godoy</strong><br>
-  São Paulo, SP · 2º semestre, seguindo para o 3º · <strong>Em busca de estágio</strong>
+  Estudante de Desenvolvimento de Sistemas na ETEC Basilides de Godoy<br>
+  São Paulo, SP · 3º semestre · Em busca de estágio
 </p>
 
 <p align="center">
@@ -14,22 +14,24 @@
 
 ## Sobre mim
 
-Estou cursando Desenvolvimento de Sistemas e gosto de aprender construindo projetos. Tenho interesse em oportunidades de estágio onde possa desenvolver minhas habilidades, colaborar com uma equipe e ganhar experiência prática na área de tecnologia.
+Estou cursando Desenvolvimento de Sistemas e gosto de aprender construindo projetos práticos. Busco uma oportunidade de estágio para colaborar com uma equipe e desenvolver minhas habilidades em programação e banco de dados.
 
 ## Tecnologias
 
-- **Linguagens:** C# e Python
-- **Banco de dados:** MySQL
+- C#
+- Python
+- MySQL
+- Git e GitHub
+- HTML e CSS
 
 ## Projetos em destaque
 
-- [GestaoFinanceira](https://github.com/jottasilvasj/GestaoFinanceira) — projeto em C# voltado à gestão financeira.
-- [Sistema-Pedidos-e-Checkout](https://github.com/jottasilvasj/Sistema-Pedidos-e-Checkout) — projeto em C# relacionado a pedidos e checkout.
-- [bot-automacao](https://github.com/jottasilvasj/bot-automacao) — projeto de automação desenvolvido em Python.
+- [Gestão Financeira](https://github.com/jottasilvasj/GestaoFinanceira) — controle financeiro desenvolvido em C#.
+- [Sistema de Pedidos e Checkout](https://github.com/jottasilvasj/Sistema-Pedidos-e-Checkout) — fluxo de pedidos e checkout em C#.
+- [Bot de Automação](https://github.com/jottasilvasj/bot-automacao) — automação de tarefas em Python.
+- [Projeto CRUD](https://github.com/jottasilvasj/ProjetoCrud) — operações de cadastro, consulta, alteração e exclusão com PHP e MySQL.
 
 ## Contato
 
-Estou aberto a conversar sobre estágio, projetos e oportunidades de aprendizado.
-
-- LinkedIn: [linkedin.com/in/jottapedrosj](https://www.linkedin.com/in/jottapedrosj)
-- E-mail: [sdj.joaopedro@gmail.com](mailto:sdj.joaopedro@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/jottapedrosj)
+- [E-mail](mailto:sdj.joaopedro@gmail.com)
