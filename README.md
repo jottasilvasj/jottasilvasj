@@ -1,37 +1,50 @@
-<h1 align="center">Olá! Eu sou João Pedro 👋</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f172a,100:111827&text=João%20Pedro&fontSize=42&fontColor=ffffff&animation=fadeIn" />
+
+<h1 align="center">👋 Olá, eu sou João Pedro</h1>
 
 <p align="center">
-  Estudante de Desenvolvimento de Sistemas na ETEC Basilides de Godoy<br>
-  São Paulo, SP · 3º semestre · Em busca de estágio
+  Estudante de Desenvolvimento de Sistemas na ETEC Basilides de Godoy
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jottapedrosj">LinkedIn</a> ·
-  <a href="mailto:sdj.joaopedro@gmail.com">E-mail</a>
+  <a href="https://www.linkedin.com/in/jottapedrosj">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+  </a>
+  <a href="mailto:sdj.joaopedro@gmail.com">
+    <img src="https://img.shields.io/badge/E-mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
+  </a>
+  <a href="https://github.com/jottasilvasj">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+  </a>
 </p>
 
 ---
 
-## Sobre mim
+## 💻 Sobre mim
 
-Estou cursando Desenvolvimento de Sistemas e gosto de aprender construindo projetos práticos. Busco uma oportunidade de estágio para colaborar com uma equipe e desenvolver minhas habilidades em programação e banco de dados.
+- 🎓 Estudante de Desenvolvimento de Sistemas na ETEC Basilides de Godoy
+- 📍 São Paulo, Brasil
+- 🚀 Em busca da primeira oportunidade de estágio
+- 🔭 Desenvolvendo projetos com C#, Python e MySQL
+- 🌱 Evoluindo em Git, GitHub, HTML e CSS
 
-## Tecnologias
+## 🛠️ Tecnologias
 
-- C#
-- Python
-- MySQL
-- Git e GitHub
-- HTML e CSS
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,python,mysql,html,css,git,github&theme=dark" />
+</p>
 
-## Projetos em destaque
+## 🚀 Projetos em destaque
 
-- [Gestão Financeira](https://github.com/jottasilvasj/GestaoFinanceira) — controle financeiro desenvolvido em C#.
-- [Sistema de Pedidos e Checkout](https://github.com/jottasilvasj/Sistema-Pedidos-e-Checkout) — fluxo de pedidos e checkout em C#.
-- [Bot de Automação](https://github.com/jottasilvasj/bot-automacao) — automação de tarefas em Python.
-- [Projeto CRUD](https://github.com/jottasilvasj/ProjetoCrud) — operações de cadastro, consulta, alteração e exclusão com PHP e MySQL.
+| Projeto | Tecnologias | Descrição |
+|---|---|---|
+| [Sistema-Pedidos-e-Checkout](https://github.com/jottasilvasj/Sistema-Pedidos-e-Checkout) | C# | Sistema de pedidos e checkout |
+| [GestaoFinanceira](https://github.com/jottasilvasj/GestaoFinanceira) | C# | Aplicação de controle financeiro |
+| [bot-automacao](https://github.com/jottasilvasj/bot-automacao) | Python | Automação de tarefas |
+| [ProjetoCrud](https://github.com/jottasilvasj/ProjetoCrud) | PHP e MySQL | Operações CRUD |
 
-## Contato
+---
 
-- [LinkedIn](https://www.linkedin.com/in/jottapedrosj)
-- [E-mail](mailto:sdj.joaopedro@gmail.com)
+<p align="center">
+  Obrigado por visitar meu perfil! Vamos conversar sobre oportunidades de estágio.
+</p>
