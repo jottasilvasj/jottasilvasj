@@ -31,7 +31,7 @@
 ## 🛠️ Tecnologias
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cs,python,mysql,postgres,html,css,git,github&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=cs,python,mysql,postgres,mssql,html,css,git,github&theme=dark" />
 </p>
 
 ## 🚀 Projetos em destaque
