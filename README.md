@@ -26,7 +26,7 @@
 - 📍 São Paulo, Brasil
 - 🚀 Em busca da primeira oportunidade de estágio
 - 🔭 Desenvolvendo projetos com C#, Python e MySQL
-- 🌱 Evoluindo em Git, GitHub, HTML e CSS
+- 🌱 Evoluindo em engenharia de dados, Claude e ETL
 
 ## Tecnologias
 
