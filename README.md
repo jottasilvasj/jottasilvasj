@@ -31,7 +31,9 @@
 ## Tecnologias
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cs,python,mysql,postgres,html,css,git,github&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=cs,python,mysql&theme=dark" />
+  <img src="https://camo.githubusercontent.com/6ba8512d7eb275bfe12af8ab7cff4154c0c5c915de28422125649f030a782e79/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f64657669636f6e732f64657669636f6e406c61746573742f69636f6e732f6d6963726f736f667473716c7365727665722f6d6963726f736f667473716c7365727665722d6f726967696e616c2e737667" alt="Microsoft SQL Server" height="48" />
+  <img src="https://skillicons.dev/icons?i=postgres,html,css,git,github&theme=dark" />
 </p>
 
 ## Projetos em destaque
