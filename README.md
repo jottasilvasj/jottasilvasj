@@ -1,6 +1,6 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f172a,100:111827&text=João%20Pedro&fontSize=42&fontColor=ffffff&animation=fadeIn" />
 
-<h1 align="center">👋 Olá, eu sou João Pedro</h1>
+<h1 align="center">Olá, eu sou João Pedro</h1>
 
 <p align="center">
   Estudante de Desenvolvimento de Sistemas na ETEC Basilides de Godoy
@@ -20,7 +20,7 @@
 
 ---
 
-## 💻 Sobre mim
+##  Sobre mim
 
 - 🎓 Estudante de Desenvolvimento de Sistemas na ETEC Basilides de Godoy
 - 📍 São Paulo, Brasil
@@ -28,13 +28,13 @@
 - 🔭 Desenvolvendo projetos com C#, Python e MySQL
 - 🌱 Evoluindo em Git, GitHub, HTML e CSS
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cs,python,mysql,postgres,mssql,html,css,git,github&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=cs,python,mysql,postgres,html,css,git,github&theme=dark" />
 </p>
 
-## 🚀 Projetos em destaque
+## Projetos em destaque
 
 | Projeto | Tecnologias | Descrição |
 |---|---|---|
